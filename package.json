@@ -1,0 +1,16 @@
+{
+  "name": "playwright2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "audit": "node audit.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Auditoría de dominios: aceptación de cookies y detección de script SSM / slots GAM",
+  "dependencies": {
+    "playwright": "^1.58.0"
+  }
+}
